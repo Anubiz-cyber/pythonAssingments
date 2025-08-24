@@ -73,7 +73,23 @@ print(nonLetterRemoval('Data-=driven@2025'))
 '''
 6.
 '''
+import math
 
+def calculate_triangle_area(a, b, c):
+    # Calculate the semi-perimeter
+    s = (a + b + c) / 2
+    
+    # Calculate the area using Heron's formula
+    area = math.sqrt(s * (s - a) * (s - b) * (s - c))
+    
+    return area
+
+# Example usage:
+a = 3
+b = 4
+c = 5
+area = calculate_triangle_area(a, b, c)
+print(f"The area of the triangle is: {area:.1f}")
 '''
 7.
 '''
